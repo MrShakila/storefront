@@ -244,7 +244,7 @@ img {
 	height: auto; // Make sure images are scaled correctly.
 	max-width: 100%; // Adhere to container width.
 	display: block;
-	border-radius: 3px;
+	border-radius: 9999px;
 }
 
 a {
@@ -529,7 +529,7 @@ body {
 
 .screen-reader-text:focus {
 	background-color: #f1f1f1;
-	border-radius: 3px;
+	border-radius: 9999px;
 	box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.6);
 	clip: auto !important;
 	display: block;
@@ -695,7 +695,7 @@ table {
 
 			.comment-text {
 				padding: ms(3);
-				border-radius: 3px;
+				border-radius: 9999px;
 
 				p:last-child {
 					margin-bottom: 0;
@@ -898,7 +898,7 @@ input[type="submit"],
 .wc-block-grid__products .wc-block-grid__product .wp-block-button__link,
 .added_to_cart {
 	border: 0;
-	border-radius: 0;
+	border-radius: 9999px;
 	background: none;
 	background-color: $color_body;
 	border-color: $color_body;
@@ -1066,7 +1066,7 @@ fieldset {
 		margin-top: 0;
 		padding: 0;
 		display: inline-block;
-		border-radius: 0;
+		border-radius: 9999px;
 	}
 }
 
@@ -1212,7 +1212,7 @@ button.menu-toggle {
 	position: relative;
 	border: 2px solid transparent;
 	box-shadow: none;
-	border-radius: 2px;
+	border-radius: 9999px;
 	background-image: none;
 	padding: ms(-2) ms(-1) ms(-2) ms(5);
 	font-size: ms(-1);
@@ -1238,7 +1238,7 @@ button.menu-toggle {
 		left: 1em;
 		margin-top: -1px;
 		transition: all, ease, 0.2s;
-		border-radius: 3px;
+		border-radius: 9999px;
 	}
 
 	&::before {

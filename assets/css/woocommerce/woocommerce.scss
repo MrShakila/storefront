@@ -457,7 +457,7 @@ ul.products,
 				display: block;
 				height: 2em;
 				width: 2em;
-				border-radius: 3px;
+				border-radius: 9999px;
 				z-index: 99;
 				text-align: center;
 			}
@@ -764,7 +764,7 @@ a.reset_variations {
 			@include clearfix;
 
 			.comment_container {
-				border-radius: 3px;
+				border-radius: 9999px;
 
 				@include clearfix;
 
@@ -1887,7 +1887,7 @@ p.stars {
 	font-weight: 600;
 	display: inline-block;
 	margin-bottom: 1em;
-	border-radius: 3px;
+	border-radius: 9999px;
 	position: relative;
 }
 
@@ -1957,7 +1957,7 @@ p.no-comments {
 	margin-bottom: ms(5);
 	background-color: $success;
 	margin-left: 0;
-	border-radius: 2px;
+	border-radius: 9999px;
 	color: #fff;
 	clear: both;
 	border-left: ms(-2) solid rgba(0, 0, 0, 0.15);
@@ -2001,7 +2001,7 @@ p.no-comments {
 		border-left-width: 1px;
 		border-left-style: solid;
 		border-left-color: rgba(255, 255, 255, 0.25) !important;
-		border-radius: 0;
+		border-radius: 9999px;
 
 		&:hover {
 			background: none;
@@ -3216,7 +3216,7 @@ dl.variation {
 
 			img {
 				max-width: 90px;
-				border-radius: 0;
+				border-radius: 9999px;
 			}
 
 			&[rel="prev"] {

@@ -179,7 +179,7 @@
 		margin-bottom: ms(2);
 
 		.wp-block-button__link {
-			border-radius: 0;
+			border-radius: 9999px;
 			font-size: ms(1);
 			line-height: 1.618;
 			border: 0;
@@ -594,7 +594,7 @@
 			text-shadow: none;
 			display: inline-block;
 			-webkit-appearance: none;
-			border-radius: 0;
+			border-radius: 9999px;
 			opacity: 1;
 		}
 	}
@@ -608,7 +608,7 @@
 
 	.wp-block-code {
 		border: none;
-		border-radius: 0;
+		border-radius: 9999px;
 		padding: ms(3);
 	}
 

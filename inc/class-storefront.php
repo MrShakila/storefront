@@ -378,7 +378,7 @@ if ( ! class_exists( 'Storefront' ) ) :
 			$google_fonts = apply_filters(
 				'storefront_google_font_families',
 				array(
-					'source-sans-pro' => 'Source+Sans+Pro:400,300,300italic,400italic,600,700,900',
+					'inter' => 'Inter:300,400,500,600,700',
 				)
 			);
 
@@ -501,7 +501,7 @@ if ( ! class_exists( 'Storefront' ) ) :
 		public function print_embed_styles() {
 			global $storefront_version;
 
-			wp_enqueue_style( 'source-sans-pro', '//fonts.googleapis.com/css?family=Source+Sans+Pro:400,300,300italic,400italic,700,900', array(), $storefront_version );
+			wp_enqueue_style( 'inter', '//fonts.googleapis.com/css?family=Inter:300,400,500,600,700', array(), $storefront_version );
 			$accent_color     = get_theme_mod( 'storefront_accent_color' );
 			$background_color = storefront_get_content_background_color();
 			?>
@@ -509,8 +509,8 @@ if ( ! class_exists( 'Storefront' ) ) :
 				.wp-embed {
 					padding: 2.618em !important;
 					border: 0 !important;
-					border-radius: 3px !important;
-					font-family: "Source Sans Pro", "Open Sans", sans-serif !important;
+					border-radius: 9999px !important;
+					font-family: "Inter", "Open Sans", sans-serif !important;
 					background-color: <?php echo esc_html( storefront_adjust_color_brightness( $background_color, -7 ) ); ?> !important;
 				}
 
